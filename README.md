@@ -107,6 +107,3 @@ Electronics and Communication Engineering (ECE)
 
 Technologies: Embedded Systems | IoT | RFID | GSM | Cloud Data Storage
 
-⚠️ Important Note
-
-Configure Wi-Fi credentials, Google Apps Script URL and GSM phone number before uploading the program. Do not publish private credentials or student personal information.
